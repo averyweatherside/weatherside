@@ -36,26 +36,33 @@ nav {
   padding: 20px;
 }
 
-.navbar {
-  display: flex;
-  background: #004C66;
-  align-items: center;
-  justify-content: space-between;
-  width: 100%;
-  position: fixed;
-  padding: 0 30px;
-}
+ .navbar {
+      display: flex;
+      background: #004C66;
+      align-items: center;
+      justify-content: space-between;
+      width: 100%;
+      height: 70px;
+      position: fixed;
+      padding: 0 30px;
+    }
 
-.navbar .logo img {
-  width: 100%;
-  margin-top: 10px;
-}
+    .navbar .logo img {
+      width: 100%;
+      margin-top: 10px;
+    }
 
-.navbar .nav-link {
-  padding: 10px 50px;
-  color: #333;
-  background-color: red;
-}
+    nav{
+      margin-left: auto;
+    }
+
+    .navbar .nav-link {
+      padding: 10px 50px;
+      color: #333;
+      background-color: red;
+      color: white;
+    }
+
 
   
 /* Style the list inside the menu */
@@ -97,31 +104,54 @@ footer {
     height: auto;
   }
 }
-  .burger {
-  display: none;
-}
+    .burger {
+      display: none;
+    }
 
-.burger div {
-  width: 25px;
-  height: 2px;
-  background-color: #333;
-  margin: 5px;
-  border-radius: 25%;
-}
+    .burgerContainer{
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+    }
+    .burger div {
+      width: 25px;
+      height: 2px;
+      background-color: #fff;
+      margin: 5px;
+      border-radius: 25%;
+    }
 
-@media (max-width: 813px) {
-  .nav-link {
-    position: absolute;
-    padding: none;
-    right: 0px;
-    height: 92vh;
-    top: 8vh;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 50%;
-  }
-}
+    @media (max-width: 1200px) {
+      nav {
+        position: fixed;
+        padding: 20px;
+        right: -100%; /* Hiding the Nav */
+        height: calc(100% - 70px); /* Minus header height */
+        top: 70px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 270px;
+        background: #fff;
+        border-left: solid 1px #ddd;
+        transition: all 0.4s ease;
+      }
+      nav.showNav{
+        right: 0;
+      }
+      nav ul{
+        width: 100%;
+      }
+      .navbar .nav-link{
+        width: 100%;
+        display: block;
+        margin: 5px 0;
+        text-align: center;
+      }
+      .burger{
+        display: inline-block;
+      }
+    }
 </style>
 </head>
 <body>
@@ -151,6 +181,44 @@ footer {
     </div>
 
   </header>
+
+
+
+  <header class="navbar">
+    <a href="" class="logo">
+    </a>
+    <nav>
+        <ul>
+            <a href="https://music.apple.com/us/artist/avery-weatherside/6833740737">apple music</a>
+            <a href="https://open.spotify.com/artist/5bW4HgTF1hyIgim96yK7uD">spotify</a>
+            <a href="https://soundcloud.com/averyweatherside">soundcloud</a>
+            <a href="https://www.youtube.com/@weatherside_crush">video</a></li>
+            <a href="#">photo</a></li>
+            <a href="http://www.averyweatherside.com/bio">bio</a>
+        </ul>
+    </nav>
+    <div class='burgerContainer'>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </div>
+</header>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script>
+    $(".burgerContainer").on("click", function () {
+        $("nav").toggleClass("showNav");
+    });
+</script>
+
+
+
+
+
+
+  
 
   
 
