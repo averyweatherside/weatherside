@@ -1,3 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Avery Weatherside</title>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+  
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Style the header */
+header {
+
+  padding: 15px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+/* Create two columns/boxes that floats next to each other */
+nav {
+  float: left;
+  width: 30%;
+
+  height: 2000px; /* only for demonstration, should be removed */
+  padding: 20px;
+}
+
+ .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 15%;
+      height: 70px;
+      position: fixed;
+      padding:  5px;
+    }
+
+    .navbar .logo img {
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    nav{
+      margin-left: auto;
+    }
+
+    .navbar .nav-link {
+      padding: 10px 50px;
+      background-color: red;
+      color: white;
+    }
+
+
+  
+/* Style the list inside the menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  font-size: 20px;
+
+  color: black;
+}
+
+article {
+  float: left;
+  padding: 20px;
+  width: 70%;
+  background-color: #f1f1f1;
+  height: 300px; /* only for demonstration, should be removed */
+}
+
+/* Clear floats after the columns */
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Style the footer */
+footer {
+  background-color: #777;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+/* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
+@media (max-width: 600px) {
+  nav, article {
+    width: 100%;
+    height: auto;
+  }
+}
+    .burger {
+      display: none;
+    }
+
+    .burgerContainer{
+      cursor: pointer;
+      display: flex;
+      align-items: left;
+    }
+    .burger div {
+      width: 25px;
+      height: 2px;
+      background-color: #fff;
+      margin: 5px;
+      border-radius: 25%;
+    }
+
+    @media (max-width: 1200px) {
+      nav {
+        position: fixed;
+        padding: 20px;
+        right: -100%; /* Hiding the Nav */
+        height: calc(100% - 70px); /* Minus header height */
+        top: 70px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 280px;
+        background: #fff;
+        border-left: solid 1px #ddd;
+        transition: all 0.4s ease;
+      }
+      nav.showNav{
+        right: 0;
+      }
+      nav ul{
+        width: 100%;
+      }
+      .navbar .nav-link{
+        width: 100%;
+        display: block;
+        margin: 5px 0;
+        text-align: center;
+      }
+      .burger{
+        display: inline-block;
+      }
+    }
 div.gallery {
   display: flex;
   flex-wrap: wrap;
@@ -35,3 +187,135 @@ div.gallery-item div.desc {
     width: calc(100% - 20px);
   }
 }
+</style>
+</head>
+<body>
+
+
+<section>
+
+
+  
+    <nav>
+        <a target="_blank" href="http://www.averyweatherside.com/">    
+<img src="AveryWeathersideLogoTextWebsite.png" alt="avery weatherside" style="width:280px;height: auto;">
+      <ul>
+       <li><a href="https://music.apple.com/us/artist/avery-weatherside/6833740737">apple music</a></li>
+      <li><a href="https://open.spotify.com/artist/5bW4HgTF1hyIgim96yK7uD">spotify</a></li>
+      <li><a href="https://soundcloud.com/averyweatherside">soundcloud</a></li>
+      <li><a href="https://www.youtube.com/@weatherside_crush">video</a></li>
+      <li><a href="#">photo</a></li>
+      <a href="http://www.averyweatherside.com/bio">bio</a>
+      </ul>
+    </nav>
+
+    <div class="burger">
+      <div class="line1"></div>
+      <div class="line2"></div>
+      <div class="line3"></div>
+    </div>
+
+  </header>
+
+
+
+  <header class="navbar">
+    <a href="" class="logo">
+    </a>
+    <nav>
+        <ul>
+            <a href="https://music.apple.com/us/artist/avery-weatherside/6833740737">apple music</a>
+            <a href="https://open.spotify.com/artist/5bW4HgTF1hyIgim96yK7uD">spotify</a>
+            <a href="https://soundcloud.com/averyweatherside">soundcloud</a>
+            <a href="https://www.youtube.com/@weatherside_crush">video</a></li>
+            <a href="#">photo</a></li>
+            <a href="http://www.averyweatherside.com/bio">bio</a>
+        </ul>
+    </nav>
+    <div class='burgerContainer'>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </div>
+</header>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script>
+    $(".burgerContainer").on("click", function () {
+        $("nav").toggleClass("showNav");
+    });
+</script>
+
+
+
+
+
+
+  
+
+  
+
+ <div class="gallery">
+  
+
+  
+<div class="gallery-item">
+  <a target="_blank" href="CrossingUntitled1.jpg">
+    <img src="CrossingUntitled1.jpg" alt=" " width="1200" height="800">
+  </a>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="CrossingUntitled2.jpg">
+    <img src="CrossingUntitled2.jpg" alt="" width="1200" height="800">
+  </a>
+</div>
+  
+
+
+
+
+</div>
+
+<div class="gallery">
+  
+
+  
+<div class="gallery-item">
+  <a target="_blank" href="CrossingUntitled3.png">
+    <img src="CrossingUntitled3.png" alt=" " width="1200" height="800">
+  </a>
+</div>
+  
+<div class="gallery-item">
+  <a target="_blank" href="CrossingUntitled4.jpg">
+    <img src="CrossingUntitled4.jpg" alt="" width="1200" height="800">
+  </a>
+</div>
+
+
+
+
+<div class="gallery">
+
+
+
+  
+<div class="gallery-item">
+  <a target="_blank" href="CrossingUntitled5.jpg">
+    <img src="CrossingUntitled5.jpg" alt=" " width="1200" height="800">
+  </a>
+</div>
+
+<div class="gallery-item">
+  <a target="_blank" href="CrossingUntitled6.jpg">
+    <img src="CrossingUntitled6.jpg" alt=" " width="1200" height="800">
+  </a>
+</div>
+
+  
+
+</body>
+</html>
