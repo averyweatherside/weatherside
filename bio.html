@@ -2,12 +2,17 @@
 <html lang="en">
 <head>
 <title>Avery Weatherside</title>
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="manifest" href="/site.webmanifest">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <style>
 * {
   box-sizing: border-box;
 }
+  
 
 body {
   font-family: Arial, Helvetica, sans-serif;
@@ -15,8 +20,8 @@ body {
 
 /* Style the header */
 header {
-  background-color: #666;
-  padding: 30px;
+
+  padding: 15px;
   text-align: center;
   font-size: 35px;
   color: white;
@@ -31,6 +36,33 @@ nav {
   padding: 20px;
 }
 
+ .navbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      width: 15%;
+      height: 70px;
+      position: fixed;
+      padding:  5px;
+    }
+
+    .navbar .logo img {
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    nav{
+      margin-left: auto;
+    }
+
+    .navbar .nav-link {
+      padding: 10px 50px;
+      background-color: red;
+      color: white;
+    }
+
+
+  
 /* Style the list inside the menu */
 nav ul {
   list-style-type: none;
@@ -70,38 +102,134 @@ footer {
     height: auto;
   }
 }
+    .burger {
+      display: none;
+    }
+
+    .burgerContainer{
+      cursor: pointer;
+      display: flex;
+      align-items: left;
+    }
+    .burger div {
+      width: 25px;
+      height: 2px;
+      background-color: #fff;
+      margin: 5px;
+      border-radius: 25%;
+    }
+
+    @media (max-width: 1200px) {
+      nav {
+        position: fixed;
+        padding: 20px;
+        right: -100%; /* Hiding the Nav */
+        height: calc(100% - 70px); /* Minus header height */
+        top: 70px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 280px;
+        background: #fff;
+        border-left: solid 1px #ddd;
+        transition: all 0.4s ease;
+      }
+      nav.showNav{
+        right: 0;
+      }
+      nav ul{
+        width: 100%;
+      }
+      .navbar .nav-link{
+        width: 100%;
+        display: block;
+        margin: 5px 0;
+        text-align: center;
+      }
+      .burger{
+        display: inline-block;
+      }
+    }
 </style>
 </head>
 <body>
 
 
 <section>
-  <nav>
-    
-<img src="AveryWeathersideLogoTextWebsite.png" alt="avery weatherside" style="width:300px;height: auto;">
-</a> 
-<ul>
-      <li><a href="https://music.apple.com/us/artist/avery-weatherside/6833740737">apple music</a></li>
+
+
+  
+    <nav>
+        <a target="_blank" href="http://www.averyweatherside.com/">    
+<img src="AveryWeathersideLogoTextWebsite.png" alt="avery weatherside" style="width:280px;height: auto;">
+      <ul>
+       <li><a href="https://music.apple.com/us/artist/avery-weatherside/6833740737">apple music</a></li>
       <li><a href="https://open.spotify.com/artist/5bW4HgTF1hyIgim96yK7uD">spotify</a></li>
       <li><a href="https://soundcloud.com/averyweatherside">soundcloud</a></li>
-      <li><a href="#">video</a></li>
+      <li><a href="https://www.youtube.com/@weatherside_crush">video</a></li>
       <li><a href="#">photo</a></li>
-      <a href="#">bio</a>
-    </ul>
-  </nav>
+      <a href="http://www.averyweatherside.com/bio">bio</a>
+      </ul>
+    </nav>
+
+    <div class="burger">
+      <div class="line1"></div>
+      <div class="line2"></div>
+      <div class="line3"></div>
+    </div>
+
+  </header>
+
+
+
+  <header class="navbar">
+    <a href="" class="logo">
+    </a>
+    <nav>
+        <ul>
+            <a href="https://music.apple.com/us/artist/avery-weatherside/6833740737">apple music</a>
+            <a href="https://open.spotify.com/artist/5bW4HgTF1hyIgim96yK7uD">spotify</a>
+            <a href="https://soundcloud.com/averyweatherside">soundcloud</a>
+            <a href="https://www.youtube.com/@weatherside_crush">video</a></li>
+            <a href="#">photo</a></li>
+            <a href="http://www.averyweatherside.com/bio">bio</a>
+        </ul>
+    </nav>
+    <div class='burgerContainer'>
+        <div class="burger">
+            <div class="line1"></div>
+            <div class="line2"></div>
+            <div class="line3"></div>
+        </div>
+    </div>
+</header>
+
+<script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script>
+    $(".burgerContainer").on("click", function () {
+        $("nav").toggleClass("showNav");
+    });
+</script>
+
+
+
+
+
+
+  
+
+  
 
   <div class="center">
 </div>
 
 <div class="box">
-<p style="font-size:160%; font-family:helvetica;"><b>avery weatherside is an contemporary american artist from <br> atlanta, georgia. she currently works in los angeles.
+<p style="font-size:130%; font-family:helvetica;"><b>avery weatherside is an contemporary american artist from <br> atlanta, georgia. she currently works in los angeles.
 <br> <a href="mailto:averyweatherside@gmail.com">averyweatherside@gmail.com</a> <br><br>
 her work has been featured in <a href="https://moranmorangallery.com/exhibition/missing-chunks/">becky kolund's missing chunks gallery</a> <br>
+
 </b></p>
 <p> </p>
-
-
-</div>
 
 
 </div>
